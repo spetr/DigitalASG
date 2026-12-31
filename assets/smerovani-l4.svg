@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="268" viewBox="0 0 1000 268" role="img">
+<title>Směrování TCP a UDP</title>
+<desc>Vstupní a cílový port lze zvolit nezávisle. Při ukončení TLS na bráně se pro odchozí spojení nastavuje samostatné šifrování.</desc>
+<defs>
+<marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#0079a6"/></marker>
+<marker id="g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#53720e"/></marker>
+<marker id="w" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#b35a10"/></marker>
+</defs>
+<rect width="1000" height="268" rx="22" fill="#fbf7f1"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="156" y="36" text-anchor="middle" font-size="23" fill="#0079a6" font-weight="700">Klient</text>
+<text x="500" y="36" text-anchor="middle" font-size="23" fill="#003f66" font-weight="700">Služba na VIP</text>
+<text x="836" y="36" text-anchor="middle" font-size="23" fill="#53720e" font-weight="700">Backend</text>
+<text x="156" y="91" text-anchor="middle" font-size="22" fill="#003f66" font-weight="500">Proud TCP</text>
+<path d="M264 84 H340" stroke="#0079a6" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#b)"/>
+<text x="500" y="91" text-anchor="middle" font-size="23" fill="#003f66" font-weight="700">TCP · pass-through</text>
+<path d="M660 84 H712" stroke="#53720e" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#g)"/>
+<text x="853" y="91" text-anchor="middle" font-size="22" fill="#53720e" font-weight="500">Původní proud</text>
+<text x="156" y="159" text-anchor="middle" font-size="22" fill="#003f66" font-weight="500">TLS</text>
+<path d="M264 152 H340" stroke="#0079a6" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#b)"/>
+<text x="500" y="159" text-anchor="middle" font-size="23" fill="#003f66" font-weight="700">TCP · terminate</text>
+<path d="M660 152 H712" stroke="#53720e" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#g)"/>
+<text x="853" y="159" text-anchor="middle" font-size="22" fill="#53720e" font-weight="500">TLS nebo prosté TCP</text>
+<text x="156" y="227" text-anchor="middle" font-size="22" fill="#003f66" font-weight="500">Datagram UDP</text>
+<path d="M264 220 H340" stroke="#0079a6" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#b)"/>
+<text x="500" y="227" text-anchor="middle" font-size="23" fill="#003f66" font-weight="700">UDP · relace a limity</text>
+<path d="M660 220 H712" stroke="#53720e" stroke-width="3.2" stroke-linejoin="round" fill="none" marker-end="url(#g)"/>
+<text x="853" y="227" text-anchor="middle" font-size="22" fill="#53720e" font-weight="500">Datagram UDP</text>
+</g>
+</svg>
